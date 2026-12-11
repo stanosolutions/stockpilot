@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+}
+
+@theme {
+  --color-navy-950: #061024;
+  --color-navy-900: #0b1b36;
+  --color-navy-800: #132a52;
+  --color-navy-700: #1c3a6e;
+  --color-navy-600: #2a4f8f;
+  --color-navy-500: #3d66ad;
+  --color-navy-200: #c9d5ea;
+  --color-navy-100: #e2e9f4;
+  --color-navy-50: #f0f4fa;
+}
+
+html {
+  background: #f3f5f9;
+}
+
+body {
+  color: var(--color-navy-900);
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+.sidebar-grid {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+@keyframes fade {
+  from { opacity: 0; }
+}
+@keyframes pop {
+  from { opacity: 0; transform: translateY(8px) scale(0.98); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
